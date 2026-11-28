@@ -44,7 +44,11 @@ describe('withDatabase', () => {
     });
 
     await expect(withDatabase(bindings, query)).resolves.toBe(42);
-    expect(pg.create).toHaveBeenCalledWith(expect.objectContaining({ connectionString }), expect.any(EventEmitter));
+    expect(pg.create).toHaveBeenCalledWith(expect.objectContaining({
+      connectionString,
+      connectionTimeoutMillis: 5_000,
+      query_timeout: 10_000,
+    }), expect.any(EventEmitter));
     expect(pg.end).toHaveBeenCalledTimes(1);
   });
 
