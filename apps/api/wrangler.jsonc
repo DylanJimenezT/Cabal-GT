@@ -1,0 +1,15 @@
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+    "name": "cabal-gt-api",
+    "main": "src/index.ts",
+    "compatibility_date": "2026-07-01",
+    "compatibility_flags": [
+        "nodejs_compat"
+    ],
+    "hyperdrive": [
+        {
+            "binding": "HYPERDRIVE",
+            "id": "2614a9a4818545a69271da7884947af2"
+        }
+    ]
+}

@@ -1,0 +1,2 @@
+# Solo se necesita para operaciones con PostgreSQL en el entorno local.
+# DATABASE_URL=postgresql://user:password@127.0.0.1:5432/postgres?sslmode=disable
